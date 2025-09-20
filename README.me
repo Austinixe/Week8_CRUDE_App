@@ -1,0 +1,65 @@
+# Week 8 CRUD Application: Products & Orders
+
+A simple **CRUD (Create, Read, Update, Delete)** application built with **Node.js (Express)** using **SQLite** as the database.  
+
+---
+
+## Project Overview
+This project manages two entities: **Products** and **Orders**, allowing you to:
+- Create new products and orders  
+- View existing records  
+- Update existing records  
+- Delete records  
+
+---
+
+## Tech Stack
+- **Backend:** Node.js + Express  
+- **Database:** SQLite (via `db.js`)  
+- **Libraries:** body-parser, cors  
+
+---
+
+## Installation
+
+1. Clone the repository:
+```bash
+git clone <your-repo-link>
+cd wk-8-crud-app
+
+2. Install dependencies:
+```bash
+npm install
+
+node server.js
+
+wk-8-crud-app/
+├─ server.js          # Main server file
+├─ db.js              # Database connection and setup
+├─ routes/
+│   ├─ products.js    # CRUD endpoints for Products
+│   └─ orders.js      # CRUD endpoints for Orders
+├─ package.json
+├─ package-lock.json
+└─ node_modules/
+
+API Endpoints
+Products
+Method	Endpoint	Description
+GET	/products/	Retrieve all products
+POST	/products/	Create a new product
+PUT	/products/:id	Update a product by ID
+DELETE	/products/:id	Delete a product by ID
+Orders
+Method	Endpoint	Description
+GET	/orders/	Retrieve all orders
+POST	/orders/	Create a new order
+PUT	/orders/:id	Update an order by ID
+DELETE	/orders/:id	Delete an order by ID
+License
+
+This project is licensed under the MIT License – you are free to use, modify, and distribute it.
+
+If you want, I can merge this API Endpoints and License section into your current README so you have a complete file ready to paste and push.
+
+Do you want me to do that?
